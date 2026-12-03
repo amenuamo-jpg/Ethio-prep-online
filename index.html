@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Amenu Melkamu — building study planners, practice quizzes, and stress-free exam preparation tools for students in Ethiopia." />
+  <title>Amenu Melkamu | Student-First Web Portfolio &amp; Exam Prep Tools</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+
+  <!-- Bootstrap Icons (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- Tailwind CSS (CDN) with Preflight Disabled to avoid resetting Bootstrap 5 -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      corePlugins: {
+        preflight: false
+      }
+    };
+  </script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar navbar-expand-lg sticky-top custom-navbar" aria-label="Primary Navigation">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="#hero">
+        <span class="brand-mark d-inline-flex align-items-center justify-content-center rounded-3">
+          <i class="bi bi-mortarboard-fill"></i>
+        </span>
+        <span>Amenu Melkamu</span>
+      </a>
+
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#what-i-do">What I Do</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tools">Live Tools</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-primary-custom btn-sm px-3 py-2 rounded-pill" href="#cta">Contact Me</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <header id="hero" class="hero-section">
+    <div class="container">
+      <div class="hero-flex">
+        <div class="hero-content">
+          <span class="section-pill d-inline-flex align-items-center gap-2 mb-3">
+            <i class="bi bi-stars text-warning"></i>
+            Empowering Students in Ethiopia
+          </span>
+
+          <h1 class="hero-title mb-3">
+            Hi, I&apos;m <span class="text-emerald-brand">Amenu Melkamu</span>. I build tools that turn exam stress into a clear study plan.
+          </h1>
+
+          <p class="hero-subtitle mb-4">
+            Many students in Ethiopia fail exams not from lack of ability, but because they have <strong>no structured study plan</strong>, <strong>few practice tests</strong>, and overwhelming <strong>exam stress</strong>. I design clean, accessible web solutions that help learners plan daily study hours, practice actively, and walk into exam halls with confidence.
+          </p>
+
+          <div class="hero-actions d-flex flex-wrap gap-3 mb-4">
+            <a href="#tools" class="btn btn-primary-custom btn-lg px-4 rounded-pill">
+              <i class="bi bi-calculator me-2"></i>Try Study Tools
+            </a>
+            <a href="#portfolio" class="btn btn-outline-custom btn-lg px-4 rounded-pill">
+              <i class="bi bi-folder2-open me-2"></i>View Portfolio
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">3</span>
+              <span class="stat-label">Core Exam Barriers Addressed</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">2</span>
+              <span class="stat-label">Interactive JS Study Tools</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Mobile-Friendly &amp; Free</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-card rounded-4 p-3 bg-white shadow-sm">
+            <img src="images/hero-study.svg" alt="Illustration of an exam study plan schedule and quick quiz interface" class="img-fluid rounded-3" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== WHAT I DO ==================== -->
+  <section id="what-i-do" class="section-padding bg-white">
+    <div class="container">
+      <div class="section-header text-center mx-auto mb-5">
+        <span class="section-eyebrow">What I Do</span>
+        <h2 class="section-title mt-2 mb-3">Solving the 3 Biggest Exam Challenges</h2>
+        <p class="section-description">
+          Every project I build focuses on practical, lightweight web tools tailored for high school and university students across Ethiopia.
+        </p>
+      </div>
+
+      <div class="what-flex">
+        <article class="service-card custom-card">
+          <div class="service-icon icon-emerald mb-3">
+            <i class="bi bi-calendar2-week"></i>
+          </div>
+          <h3 class="card-heading mb-2">Structured Study Planning</h3>
+          <p class="card-copy mb-3">
+            Students often cram right before national or semester exams. I build simple planners that turn remaining days and daily hours into balanced, realistic subject schedules.
+          </p>
+          <span class="badge bg-success-subtle text-success-emphasis rounded-pill px-3 py-2">Solves: No Study Plan</span>
+        </article>
+
+        <article class="service-card custom-card">
+          <div class="service-icon icon-amber mb-3">
+            <i class="bi bi-patch-check"></i>
+          </div>
+          <h3 class="card-heading mb-2">Active Practice &amp; Quizzes</h3>
+          <p class="card-copy mb-3">
+            Reading notes passively isn&apos;t enough. I create fast, low-data self-test quizzes with instant scoring and clear explanations so students spot weak topics early.
+          </p>
+          <span class="badge bg-warning-subtle text-warning-emphasis rounded-pill px-3 py-2">Solves: Few Practice Tests</span>
+        </article>
+
+        <article class="service-card custom-card">
+          <div class="service-icon icon-sky mb-3">
+            <i class="bi bi-heart-pulse"></i>
+          </div>
+          <h3 class="card-heading mb-2">Calm, Low-Stress UX</h3>
+          <p class="card-copy mb-3">
+            Cluttered interfaces increase anxiety. I design calming layouts, pacing reminders, and achievable daily goals that keep students focused without burnout.
+          </p>
+          <span class="badge bg-info-subtle text-info-emphasis rounded-pill px-3 py-2">Solves: Exam Stress</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT ME ==================== -->
+  <section id="about" class="section-padding section-tinted">
+    <div class="container">
+      <div class="about-flex">
+        <div class="about-media">
+          <div class="about-frame rounded-4 p-3 bg-white shadow-sm">
+            <img src="images/about-profile.svg" alt="Stylized portrait illustration of Amenu Melkamu working on student tools" class="img-fluid rounded-3" />
+          </div>
+        </div>
+
+        <div class="about-body">
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title mt-2 mb-3">Building Accessible Digital Tools for Ethiopian Learners</h2>
+          <p class="mb-3 text-slate-600 leading-relaxed">
+            Hello! I&apos;m <strong>Amenu Melkamu</strong>, a web developer and problem-solver passionate about education technology in Ethiopia. Seeing talented peers struggle during Grade 12 national exams and university midterms inspired me to ask a simple question: <em>what if every student had a clear plan and quick self-tests right in their browser?</em>
+          </p>
+          <p class="mb-4 text-slate-600 leading-relaxed">
+            I focus on fast-loading front-end experiences using HTML, CSS, JavaScript, Bootstrap 5, and Tailwind CSS so tools run smoothly even on modest phones and slow connections.
+          </p>
+
+          <div class="about-highlights mb-4">
+            <div class="highlight-box">
+              <i class="bi bi-check-circle-fill text-success"></i>
+              <span>Student-centered design focused on clarity</span>
+            </div>
+            <div class="highlight-box">
+              <i class="bi bi-check-circle-fill text-success"></i>
+              <span>Lightweight tools with instant offline-friendly logic</span>
+            </div>
+            <div class="highlight-box">
+              <i class="bi bi-check-circle-fill text-success"></i>
+              <span>Built to reduce anxiety through steady daily progress</span>
+            </div>
+          </div>
+
+          <a href="#tools" class="btn btn-primary-custom rounded-pill px-4 py-2">
+            Explore My Interactive Tools <i class="bi bi-arrow-down-short ms-1"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PORTFOLIO ==================== -->
+  <section id="portfolio" class="section-padding bg-white">
+    <div class="container">
+      <div class="section-header text-center mx-auto mb-5">
+        <span class="section-eyebrow">Portfolio</span>
+        <h2 class="section-title mt-2 mb-3">Featured Student-Focused Projects</h2>
+        <p class="section-description">
+          Practical web concepts and working JavaScript applications designed to improve exam readiness.
+        </p>
+      </div>
+
+      <!-- Portfolio Project Cards -->
+      <div class="portfolio-flex mb-5">
+        <article class="portfolio-card custom-card">
+          <div class="portfolio-thumb">
+            <img src="images/project-planner.svg" alt="StudyFlow Exam Planner interface preview" class="img-fluid" />
+          </div>
+          <div class="portfolio-content">
+            <div class="d-flex flex-wrap gap-2 mb-2">
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Bootstrap 5</span>
+            </div>
+            <h3 class="card-heading mb-2">StudyFlow Exam Planner</h3>
+            <p class="card-copy mb-3">
+              Calculates remaining days until exam day and evenly distributes total study hours across all student subjects.
+            </p>
+            <a href="#study-planner-card" class="portfolio-link">
+              Launch Live Planner <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="portfolio-card custom-card">
+          <div class="portfolio-thumb">
+            <img src="images/project-quiz.svg" alt="EthioPrep Quick Quiz interface preview" class="img-fluid" />
+          </div>
+          <div class="portfolio-content">
+            <div class="d-flex flex-wrap gap-2 mb-2">
+              <span class="tech-tag">HTML/CSS</span>
+              <span class="tech-tag">JS Quiz Engine</span>
+            </div>
+            <h3 class="card-heading mb-2">EthioPrep Quick Quiz</h3>
+            <p class="card-copy mb-3">
+              Interactive 3-question rapid practice test with immediate scoring and answer explanations for active recall.
+            </p>
+            <a href="#quick-quiz-card" class="portfolio-link">
+              Take 3-Question Quiz <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="portfolio-card custom-card">
+          <div class="portfolio-thumb">
+            <img src="images/project-calm.svg" alt="CalmExam Focus and Pacing Guide preview" class="img-fluid" />
+          </div>
+          <div class="portfolio-content">
+            <div class="d-flex flex-wrap gap-2 mb-2">
+              <span class="tech-tag">Tailwind CSS</span>
+              <span class="tech-tag">UX Research</span>
+            </div>
+            <h3 class="card-heading mb-2">CalmExam Routine Kit</h3>
+            <p class="card-copy mb-3">
+              Pairs 25-minute focus blocks with breathing resets and realistic daily caps so students avoid pre-exam burnout.
+            </p>
+            <a href="#cta" class="portfolio-link">
+              Request Full Kit <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- ==================== INTERACTIVE JAVASCRIPT TOOLS ==================== -->
+      <div id="tools" class="tools-wrapper rounded-4 p-4 p-lg-5">
+        <div class="text-center mb-4">
+          <span class="section-eyebrow">Interactive Demo Lab</span>
+          <h3 class="section-title mt-2 mb-2">Try the Live Exam Prep Tools</h3>
+          <p class="section-description mx-auto">
+            Use both working JavaScript tools below to map out your exam schedule and test your readiness in under two minutes.
+          </p>
+        </div>
+
+        <div class="tools-flex">
+          <!-- TOOL 1: STUDY PLANNER -->
+          <div id="study-planner-card" class="tool-panel bg-white rounded-4 p-4 shadow-sm">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <div class="d-flex align-items-center gap-2">
+                <span class="tool-badge bg-success-subtle text-success-emphasis">
+                  <i class="bi bi-calendar-check"></i>
+                </span>
+                <div>
+                  <h4 class="h5 fw-bold mb-0">Study Planner</h4>
+                  <small class="text-muted">Exam Date + Daily Hours + Subjects</small>
+                </div>
+              </div>
+              <span class="badge rounded-pill text-bg-success">Tool 1</span>
+            </div>
+
+            <form id="studyPlannerForm" novalidate>
+              <div class="mb-3">
+                <label for="examDate" class="form-label fw-semibold">Exam Date</label>
+                <input type="date" class="form-control" id="examDate" required />
+              </div>
+
+              <div class="mb-3">
+                <label for="hoursPerDay" class="form-label fw-semibold">Study Hours per Day</label>
+                <input type="number" class="form-control" id="hoursPerDay" min="0.5" max="16" step="0.5" value="4" placeholder="e.g., 4" required />
+              </div>
+
+              <div class="mb-2">
+                <label for="subjectsInput" class="form-label fw-semibold">Subjects (comma-separated)</label>
+                <input type="text" class="form-control" id="subjectsInput" value="Mathematics, Physics, Chemistry, English" placeholder="e.g., Math, Biology, English, Civics" required />
+              </div>
+
+              <!-- Quick-add subject chips -->
+              <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                <span class="small text-muted">Quick add:</span>
+                <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill quick-subject-btn" data-subject="Biology">+ Biology</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill quick-subject-btn" data-subject="Civics">+ Civics</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill quick-subject-btn" data-subject="History">+ History</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill quick-subject-btn" data-subject="ICT">+ ICT</button>
+              </div>
+
+              <div class="d-flex flex-wrap gap-2">
+                <button type="submit" class="btn btn-primary-custom rounded-pill px-4 flex-grow-1">
+                  <i class="bi bi-lightning-charge me-1"></i>Calculate Study Plan
+                </button>
+                <button type="button" id="resetPlannerBtn" class="btn btn-outline-secondary rounded-pill px-3">
+                  Reset
+                </button>
+              </div>
+            </form>
+
+            <!-- Study Planner Output -->
+            <div id="plannerOutput" class="mt-4" aria-live="polite"></div>
+          </div>
+
+          <!-- TOOL 2: 3-QUESTION QUICK QUIZ -->
+          <div id="quick-quiz-card" class="tool-panel bg-white rounded-4 p-4 shadow-sm">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <div class="d-flex align-items-center gap-2">
+                <span class="tool-badge bg-warning-subtle text-warning-emphasis">
+                  <i class="bi bi-ui-checks-grid"></i>
+                </span>
+                <div>
+                  <h4 class="h5 fw-bold mb-0">3-Question Quick Quiz</h4>
+                  <small class="text-muted">Practice &amp; Check Your Score</small>
+                </div>
+              </div>
+              <span class="badge rounded-pill text-bg-warning">Tool 2</span>
+            </div>
+
+            <form id="quickQuizForm" novalidate>
+              <!-- Question 1 -->
+              <fieldset class="quiz-question mb-3 p-3 rounded-3">
+                <legend class="fs-6 fw-semibold mb-2">
+                  1. Which study habit most effectively reduces exam panic and improves recall?
+                </legend>
+                <div class="quiz-options">
+                  <label class="quiz-option">
+                    <input type="radio" name="q1" value="a" />
+                    <span>Cramming all chapters the night before the exam</span>
+                  </label>
+                  <label class="quiz-option">
+                    <input type="radio" name="q1" value="b" />
+                    <span>Spaced daily review paired with timed practice questions</span>
+                  </label>
+                  <label class="quiz-option">
+                    <input type="radio" name="q1" value="c" />
+                    <span>Re-reading the same textbook page without testing yourself</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <!-- Question 2 -->
+              <fieldset class="quiz-question mb-3 p-3 rounded-3">
+                <legend class="fs-6 fw-semibold mb-2">
+                  2. Solve for <em>x</em>: if 3<em>x</em> + 6 = 21, what is the value of <em>x</em>?
+                </legend>
+                <div class="quiz-options">
+                  <label class="quiz-option">
+                    <input type="radio" name="q2" value="a" />
+                    <span>x = 5</span>
+                  </label>
+                  <label class="quiz-option">
+                    <input type="radio" name="q2" value="b" />
+                    <span>x = 7</span>
+                  </label>
+                  <label class="quiz-option">
+                    <input type="radio" name="q2" value="c" />
+                    <span>x = 9</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <!-- Question 3 -->
+              <fieldset class="quiz-question mb-3 p-3 rounded-3">
+                <legend class="fs-6 fw-semibold mb-2">
+                  3. In biology, which organelle produces most of a cell&apos;s usable energy (ATP)?
+                </legend>
+                <div class="quiz-options">
+                  <label class="quiz-option">
+                    <input type="radio" name="q3" value="a" />
+                    <span>Ribosome</span>
+                  </label>
+                  <label class="quiz-option">
+                    <input type="radio" name="q3" value="b" />
+                    <span>Golgi apparatus</span>
+                  </label>
+                  <label class="quiz-option">
+                    <input type="radio" name="q3" value="c" />
+                    <span>Mitochondrion</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="d-flex flex-wrap gap-2">
+                <button type="submit" class="btn btn-amber-custom rounded-pill px-4 flex-grow-1">
+                  <i class="bi bi-check2-circle me-1"></i>Submit Quiz &amp; View Score
+                </button>
+                <button type="button" id="resetQuizBtn" class="btn btn-outline-secondary rounded-pill px-3">
+                  Retake
+                </button>
+              </div>
+            </form>
+
+            <!-- Quiz Output -->
+            <div id="quizOutput" class="mt-4" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SKILLS ==================== -->
+  <section id="skills" class="section-padding section-tinted">
+    <div class="container">
+      <div class="section-header text-center mx-auto mb-5">
+        <span class="section-eyebrow">Skills</span>
+        <h2 class="section-title mt-2 mb-3">Technologies &amp; Capabilities</h2>
+        <p class="section-description">
+          Combining modern front-end frameworks with responsive CSS fundamentals to build fast, student-friendly apps.
+        </p>
+      </div>
+
+      <div class="skills-flex">
+        <div class="skill-card custom-card">
+          <div class="d-flex justify-content-between align-items-center mb-2">
+            <span class="fw-bold"><i class="bi bi-filetype-html text-danger me-2"></i>HTML5 &amp; Semantic Markup</span>
+            <span class="fw-semibold text-emerald-brand">95%</span>
+          </div>
+          <div class="progress skill-progress" role="progressbar" aria-label="HTML5 proficiency" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar bg-success" style="width: 95%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card custom-card">
+          <div class="d-flex justify-content-between align-items-center mb-2">
+            <span class="fw-bold"><i class="bi bi-filetype-css text-primary me-2"></i>CSS3, Flexbox &amp; Media Queries</span>
+            <span class="fw-semibold text-emerald-brand">90%</span>
+          </div>
+          <div class="progress skill-progress" role="progressbar" aria-label="CSS3 proficiency" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar bg-success" style="width: 90%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card custom-card">
+          <div class="d-flex justify-content-between align-items-center mb-2">
+            <span class="fw-bold"><i class="bi bi-filetype-js text-warning me-2"></i>JavaScript (DOM &amp; Interactive Logic)</span>
+            <span class="fw-semibold text-emerald-brand">85%</span>
+          </div>
+          <div class="progress skill-progress" role="progressbar" aria-label="JavaScript proficiency" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar bg-warning" style="width: 85%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card custom-card">
+          <div class="d-flex justify-content-between align-items-center mb-2">
+            <span class="fw-bold"><i class="bi bi-bootstrap-fill text-indigo-600 me-2"></i>Bootstrap 5 &amp; Tailwind CSS</span>
+            <span class="fw-semibold text-emerald-brand">88%</span>
+          </div>
+          <div class="progress skill-progress" role="progressbar" aria-label="Bootstrap and Tailwind proficiency" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar bg-success" style="width: 88%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card custom-card">
+          <div class="d-flex justify-content-between align-items-center mb-2">
+            <span class="fw-bold"><i class="bi bi-phone text-info me-2"></i>Responsive &amp; Low-Data UX</span>
+            <span class="fw-semibold text-emerald-brand">90%</span>
+          </div>
+          <div class="progress skill-progress" role="progressbar" aria-label="Responsive UX proficiency" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar bg-info" style="width: 90%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card custom-card">
+          <div class="d-flex justify-content-between align-items-center mb-2">
+            <span class="fw-bold"><i class="bi bi-lightbulb text-amber-600 me-2"></i>EdTech Problem Solving</span>
+            <span class="fw-semibold text-emerald-brand">92%</span>
+          </div>
+          <div class="progress skill-progress" role="progressbar" aria-label="EdTech problem solving proficiency" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar bg-warning" style="width: 92%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CALL TO ACTION ==================== -->
+  <section id="cta" class="section-padding">
+    <div class="container">
+      <div class="cta-banner rounded-4 p-4 p-md-5 text-white">
+        <div class="cta-flex">
+          <div class="cta-copy">
+            <span class="badge bg-warning text-dark rounded-pill px-3 py-2 mb-3 fw-semibold">
+              Let&apos;s Collaborate
+            </span>
+            <h2 class="fw-bold mb-3">Ready to Help More Students Pass With Confidence?</h2>
+            <p class="mb-4 opacity-90">
+              Whether you&apos;re a student seeking a better study routine, a teacher wanting custom practice quizzes, or a developer building EdTech for Ethiopia, send a quick message below or connect directly.
+            </p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="https://lnkd.in/p/ecVFb8Zx" target="_blank" rel="noopener noreferrer" class="btn btn-light btn-sm rounded-pill px-3 py-2 fw-semibold text-dark d-inline-flex align-items-center gap-2">
+                <i class="bi bi-linkedin text-primary"></i>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://t.me/amoe2580" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm rounded-pill px-3 py-2 fw-semibold d-inline-flex align-items-center gap-2">
+                <i class="bi bi-telegram"></i>
+                <span>Telegram (@amoe2580)</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="cta-form-box bg-white text-dark rounded-4 p-4 shadow-sm">
+            <form id="contactForm" novalidate>
+              <div class="mb-3">
+                <label for="contactName" class="form-label fw-semibold small">Your Name</label>
+                <input type="text" class="form-control" id="contactName" placeholder="Abebe Bikila" required />
+              </div>
+              <div class="mb-3">
+                <label for="contactEmail" class="form-label fw-semibold small">Email Address</label>
+                <input type="email" class="form-control" id="contactEmail" placeholder="student@example.com" required />
+              </div>
+              <div class="mb-3">
+                <label for="contactMessage" class="form-label fw-semibold small">How can we work together?</label>
+                <textarea class="form-control" id="contactMessage" rows="2" placeholder="I'd like to collaborate on study tools..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary-custom w-100 rounded-pill py-2 fw-semibold">
+                <i class="bi bi-send me-2"></i>Send Message
+              </button>
+              <div id="contactFeedback" class="mt-3" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer text-white">
+    <div class="container">
+      <div class="footer-flex pb-4 border-bottom border-white border-opacity-10">
+        <div class="footer-brand-col">
+          <a class="d-inline-flex align-items-center gap-2 text-white text-decoration-none fw-bold fs-5 mb-2" href="#hero">
+            <span class="brand-mark d-inline-flex align-items-center justify-content-center rounded-3">
+              <i class="bi bi-mortarboard-fill"></i>
+            </span>
+            <span>Amenu Melkamu</span>
+          </a>
+          <p class="small text-white-50 mb-0">
+            Building structured study planners, active practice quizzes, and calm exam-prep tools for students across Ethiopia.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="h6 fw-bold mb-3">Quick Links</h3>
+          <ul class="list-unstyled d-flex flex-wrap gap-3 mb-0 small">
+            <li><a href="#what-i-do" class="footer-link">What I Do</a></li>
+            <li><a href="#about" class="footer-link">About Me</a></li>
+            <li><a href="#portfolio" class="footer-link">Portfolio</a></li>
+            <li><a href="#tools" class="footer-link">Study Tools</a></li>
+            <li><a href="#skills" class="footer-link">Skills</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-social-col">
+          <h3 class="h6 fw-bold mb-3">Connect</h3>
+          <div class="d-flex gap-2">
+            <a href="https://lnkd.in/p/ecVFb8Zx" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn profile" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://t.me/amoe2580" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Telegram @amoe2580" title="Telegram @amoe2580"><i class="bi bi-telegram"></i></a>
+            <a href="#cta" class="social-pill" aria-label="Email contact" title="Contact Form"><i class="bi bi-envelope-fill"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom pt-3 d-flex flex-wrap justify-content-between align-items-center gap-2 small text-white-50">
+        <span>&copy; <span id="currentYear">2026</span> Amenu Melkamu. All rights reserved.</span>
+        <a href="#hero" class="footer-link d-inline-flex align-items-center gap-1">
+          Back to top <i class="bi bi-arrow-up-short"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- Custom JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
